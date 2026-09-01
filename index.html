@@ -28,24 +28,16 @@ body {
     position: relative;
 }
 
-/* HEADER */
-
 header {
     height: 65px;
     border-bottom: 1px solid #ccc;
-
     display: grid;
     grid-template-columns: 50px 1fr 50px;
-
     align-items: center;
-
     padding: 0 12px;
-
     position: sticky;
     top: 0;
-
     background: white;
-
     z-index: 10;
 }
 
@@ -60,8 +52,6 @@ header button {
     font-size: 24px;
 }
 
-/* PAGES */
-
 .page {
     padding: 18px;
     padding-bottom: 100px;
@@ -71,28 +61,20 @@ header button {
     display: none;
 }
 
-/* FILTER */
-
 .tabs {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-
     border: 1px solid #222;
     border-radius: 6px;
-
     overflow: hidden;
-
     margin-bottom: 25px;
 }
 
 .tabs button {
     padding: 11px;
-
     background: white;
-
     border: none;
     border-right: 1px solid #ccc;
-
     cursor: pointer;
 }
 
@@ -105,13 +87,10 @@ header button {
     font-weight: bold;
 }
 
-/* FEED */
-
 .feed-title {
     display: flex;
     justify-content: space-between;
     align-items: center;
-
     margin-bottom: 15px;
 }
 
@@ -125,28 +104,20 @@ header button {
     gap: 14px;
 }
 
-/* PET CARD */
-
 .card {
     border: 1px solid #ccc;
     border-radius: 8px;
-
     overflow: hidden;
-
     cursor: pointer;
-
     background: white;
 }
 
 .card-image {
     height: 150px;
-
     background: #eee;
-
     display: flex;
     justify-content: center;
     align-items: center;
-
     overflow: hidden;
 }
 
@@ -166,15 +137,10 @@ header button {
 
 .status {
     display: inline-block;
-
     padding: 4px 7px;
-
     border: 1px solid #222;
-
     font-size: 10px;
-
     font-weight: bold;
-
     margin-bottom: 7px;
 }
 
@@ -188,79 +154,50 @@ header button {
     color: #555;
 }
 
-/* ADD BUTTON */
-
 .add {
     position: fixed;
-
     bottom: 85px;
     right: max(calc((100vw - 480px) / 2), 20px);
-
     width: 58px;
     height: 58px;
-
     border-radius: 50%;
-
     border: 1px solid #111;
-
     background: white;
-
     font-size: 32px;
-
     cursor: pointer;
-
     box-shadow: 0 3px 10px #aaa;
 }
 
-/* NAV */
-
 nav {
     position: fixed;
-
     bottom: 0;
-
     width: 100%;
     max-width: 520px;
-
     height: 72px;
-
     background: white;
-
     border-top: 1px solid #ccc;
-
     display: grid;
-
     grid-template-columns: repeat(3, 1fr);
-
     z-index: 20;
 }
 
 nav button {
     border: none;
     background: white;
-
     font-size: 23px;
-
     cursor: pointer;
 }
 
 nav small {
     display: block;
-
     font-size: 11px;
-
     margin-top: 4px;
 }
 
-/* FORM */
-
 .title {
     display: grid;
-
     grid-template-columns: 40px 1fr;
-
     align-items: center;
-
     margin-bottom: 25px;
 }
 
@@ -272,19 +209,14 @@ nav small {
 .title button {
     border: none;
     background: none;
-
     font-size: 25px;
-
     cursor: pointer;
 }
 
 label {
     display: block;
-
     font-size: 13px;
-
     font-weight: bold;
-
     margin: 15px 0 7px;
 }
 
@@ -297,13 +229,9 @@ input,
 select,
 textarea {
     width: 100%;
-
     padding: 12px;
-
     border: 1px solid #bbb;
-
     border-radius: 6px;
-
     font-family: Arial;
 }
 
@@ -313,19 +241,12 @@ textarea {
 
 .upload {
     height: 140px;
-
     border: 2px dashed #999;
-
     display: flex;
-
     flex-direction: column;
-
     justify-content: center;
-
     align-items: center;
-
     gap: 7px;
-
     cursor: pointer;
 }
 
@@ -337,26 +258,18 @@ textarea {
     display: none;
 }
 
-/* TYPE */
-
 .type {
     display: grid;
     grid-template-columns: 1fr 1fr;
-
     border: 1px solid #bbb;
-
     border-radius: 6px;
-
     overflow: hidden;
 }
 
 .type button {
     padding: 11px;
-
     border: none;
-
     background: white;
-
     cursor: pointer;
 }
 
@@ -365,54 +278,35 @@ textarea {
     font-weight: bold;
 }
 
-/* SUBMIT */
-
 .submit {
     width: 100%;
-
     padding: 15px;
-
     margin-top: 25px;
-
     border: 1px solid #111;
-
     border-radius: 6px;
-
     background: #eee;
-
     font-weight: bold;
-
     cursor: pointer;
 }
 
-/* PROFILE */
-
 .profile-top {
     display: grid;
-
     grid-template-columns: 160px 1fr;
-
     gap: 15px;
 }
 
 .profile-image {
     width: 160px;
     height: 160px;
-
     object-fit: cover;
-
     border-radius: 7px;
-
     background: #eee;
 }
 
 .info {
     border: 1px solid #ccc;
-
     border-radius: 7px;
-
     padding: 16px;
-
     margin-top: 15px;
 }
 
@@ -422,56 +316,38 @@ textarea {
 
 .info p {
     font-size: 13px;
-
     line-height: 1.6;
 }
 
 .found {
     width: 100%;
-
     padding: 14px;
-
     margin-top: 15px;
-
     background: #eee;
-
     border: 1px solid #111;
-
     border-radius: 6px;
-
     font-weight: bold;
-
     cursor: pointer;
 }
 
 .empty {
     grid-column: 1 / -1;
-
     text-align: center;
-
     padding: 50px 20px;
-
     color: #777;
 }
 
 </style>
 </head>
 
-
 <body>
 
 <div class="app">
 
-<!-- HEADER -->
-
 <header>
-
     <button>☰</button>
-
     <h1>Lost & Found Pets</h1>
-
     <button>♡</button>
-
 </header>
 
 
@@ -614,13 +490,9 @@ textarea {
         <select id="species">
 
             <option>Dog</option>
-
             <option>Cat</option>
-
             <option>Bird</option>
-
             <option>Rabbit</option>
-
             <option>Other</option>
 
         </select>
@@ -671,8 +543,7 @@ textarea {
 
         <textarea
             id="description"
-            placeholder="Add any extra details...">
-        </textarea>
+            placeholder="Add any extra details..."></textarea>
 
 
         <h3>
@@ -791,12 +662,68 @@ textarea {
 </div>
 
 
-<script>
+<script type="module">
+
+/* =========================================================
+   FIREBASE
+   ========================================================= */
+
+import {
+    doc,
+    updateDoc
+} from "https://www.gstatic.com/firebasejs/10.12.0/firebase-firestore.js";
 
 
-// ================================================
-// SIMPLE LOCAL DATABASE
-// ================================================
+/* =========================================================
+   MARK PET AS RETURNED TO OWNER
+   ========================================================= */
+
+async function markAsReturnedToOwner(reportId, ownerDetails) {
+
+    try {
+
+        const petRef = doc(
+            db,
+            "found_pets",
+            reportId
+        );
+
+        await updateDoc(petRef, {
+
+            status: "reunited",
+
+            ownerName:
+                ownerDetails.name,
+
+            ownerContact:
+                ownerDetails.contact,
+
+            returnedAt:
+                Date.now()
+
+        });
+
+        console.log(
+            "Pet marked as returned to owner!"
+        );
+
+        return true;
+
+    } catch (error) {
+
+        console.error(
+            "Error updating status: ",
+            error
+        );
+
+        return false;
+    }
+}
+
+
+/* =========================================================
+   SIMPLE LOCAL DATABASE
+   ========================================================= */
 
 let pets =
     JSON.parse(
@@ -804,16 +731,18 @@ let pets =
     ) || [];
 
 
-// Current Lost / Found selection
+/* =========================================================
+   CURRENT SETTINGS
+   ========================================================= */
 
 let currentType = "lost";
 
 let currentFilter = "all";
 
 
-// ================================================
-// CHANGE PAGE
-// ================================================
+/* =========================================================
+   CHANGE PAGE
+   ========================================================= */
 
 function showPage(page) {
 
@@ -823,17 +752,24 @@ function showPage(page) {
             p.classList.add("hidden")
         );
 
+
     document
         .getElementById(page)
         .classList.remove("hidden");
+
 
     window.scrollTo(0, 0);
 }
 
 
-// ================================================
-// SELECT LOST / FOUND
-// ================================================
+/* Make functions available to HTML onclick attributes */
+
+window.showPage = showPage;
+
+
+/* =========================================================
+   SELECT LOST / FOUND
+   ========================================================= */
 
 function setType(type, button) {
 
@@ -848,10 +784,12 @@ function setType(type, button) {
     button.classList.add("selected");
 }
 
+window.setType = setType;
 
-// ================================================
-// FILTER
-// ================================================
+
+/* =========================================================
+   FILTER
+   ========================================================= */
 
 function filterPets(filter, button) {
 
@@ -868,10 +806,12 @@ function filterPets(filter, button) {
     displayPets();
 }
 
+window.filterPets = filterPets;
 
-// ================================================
-// DISPLAY PETS
-// ================================================
+
+/* =========================================================
+   DISPLAY PETS
+   ========================================================= */
 
 function displayPets() {
 
@@ -920,15 +860,15 @@ function displayPets() {
 
 
     grid.innerHTML =
-        filtered.map(
-            createCard
-        ).join("");
+        filtered
+            .map(createCard)
+            .join("");
 }
 
 
-// ================================================
-// CREATE PET CARD
-// ================================================
+/* =========================================================
+   CREATE PET CARD
+   ========================================================= */
 
 function createCard(pet) {
 
@@ -1008,9 +948,9 @@ function createCard(pet) {
 }
 
 
-// ================================================
-// OPEN PROFILE
-// ================================================
+/* =========================================================
+   OPEN PROFILE
+   ========================================================= */
 
 function openProfile(id) {
 
@@ -1178,12 +1118,14 @@ function openProfile(id) {
     showPage("profile");
 }
 
+window.openProfile = openProfile;
 
-// ================================================
-// MARK FOUND
-// ================================================
 
-function markFound(id) {
+/* =========================================================
+   MARK FOUND + FIREBASE UPDATE
+   ========================================================= */
+
+async function markFound(id) {
 
     const pet =
         pets.find(
@@ -1194,27 +1136,92 @@ function markFound(id) {
     if (!pet) return;
 
 
+    /*
+     * Ask for owner information
+     * before updating Firebase.
+     */
+
+    const ownerName =
+        prompt(
+            "Enter the owner's name:"
+        );
+
+
+    if (ownerName === null) {
+        return;
+    }
+
+
+    const ownerContact =
+        prompt(
+            "Enter the owner's contact information:"
+        );
+
+
+    if (ownerContact === null) {
+        return;
+    }
+
+
+    /*
+     * Update Firebase.
+     *
+     * Your Firebase document ID must match
+     * the pet.id used by this application.
+     */
+
+    const firebaseSuccess =
+        await markAsReturnedToOwner(
+            String(pet.id),
+            {
+                name: ownerName,
+                contact: ownerContact
+            }
+        );
+
+
+    if (!firebaseSuccess) {
+
+        alert(
+            "The pet could not be updated in Firebase. Please check your Firebase connection."
+        );
+
+        return;
+    }
+
+
+    /*
+     * Update the local version too.
+     */
+
     pet.status = "found";
+
+    pet.ownerName = ownerName;
+
+    pet.ownerContact = ownerContact;
+
+    pet.returnedAt = Date.now();
 
 
     savePets();
 
 
     alert(
-        "Pet marked as found!"
+        "Pet marked as returned to owner!"
     );
 
 
     showPage("feed");
 
-
     displayPets();
 }
 
+window.markFound = markFound;
 
-// ================================================
-// SAVE DATABASE
-// ================================================
+
+/* =========================================================
+   SAVE DATABASE
+   ========================================================= */
 
 function savePets() {
 
@@ -1226,9 +1233,9 @@ function savePets() {
 }
 
 
-// ================================================
-// SUBMIT REPORT
-// ================================================
+/* =========================================================
+   SUBMIT REPORT
+   ========================================================= */
 
 document
     .getElementById("petForm")
@@ -1241,8 +1248,8 @@ document
 
             const file =
                 document
-                .getElementById("photo")
-                .files[0];
+                    .getElementById("photo")
+                    .files[0];
 
 
             if (file) {
@@ -1273,9 +1280,9 @@ document
     );
 
 
-// ================================================
-// CREATE PET
-// ================================================
+/* =========================================================
+   CREATE PET
+   ========================================================= */
 
 function createPet(image) {
 
@@ -1287,53 +1294,53 @@ function createPet(image) {
 
         name:
             document
-            .getElementById("name")
-            .value,
+                .getElementById("name")
+                .value,
 
         species:
             document
-            .getElementById("species")
-            .value,
+                .getElementById("species")
+                .value,
 
         breed:
             document
-            .getElementById("breed")
-            .value,
+                .getElementById("breed")
+                .value,
 
         color:
             document
-            .getElementById("color")
-            .value,
+                .getElementById("color")
+                .value,
 
         location:
             document
-            .getElementById("location")
-            .value,
+                .getElementById("location")
+                .value,
 
         date:
             document
-            .getElementById("date")
-            .value,
+                .getElementById("date")
+                .value,
 
         description:
             document
-            .getElementById("description")
-            .value,
+                .getElementById("description")
+                .value,
 
         contact:
             document
-            .getElementById("contact")
-            .value,
+                .getElementById("contact")
+                .value,
 
         phone:
             document
-            .getElementById("phone")
-            .value,
+                .getElementById("phone")
+                .value,
 
         email:
             document
-            .getElementById("email")
-            .value,
+                .getElementById("email")
+                .value,
 
         image: image
 
@@ -1380,9 +1387,9 @@ function createPet(image) {
 }
 
 
-// ================================================
-// START
-// ================================================
+/* =========================================================
+   START
+   ========================================================= */
 
 displayPets();
 
